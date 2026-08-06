@@ -1,0 +1,165 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>All Services Web</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header> 
+<h1>🌍 All Services web</h1>
+
+ 
+ 
+</header>
+
+<div class="container">
+ 
+
+<div class="card" onclick="openService('Hospital Services')">
+<img src=" data:image/png;base64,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" alt="Hospital">
+<h2>Hospital</h2> 
+<p>Doctor Appointment, Ambulance, Emergency</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService('siddu food court')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr8S6u4OwkcjkM_qknbK2ErzldjyUbWMHKBv75mRKwRlHTkJvM3rEqQfJ4&s=10" alt="Food">
+<h2>Food</h2> 
+<p>Order Food, Recipes, Preparation</p>
+<a href=Order Food, Recipes, Preparation >click</a>
+ 
+</div>
+
+<div class="card" onclick="openService('Hotel Booking')">;
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzLsbHTnnDg2f3JukgVS_mw6T6E9MrinOPl6UTRikQuA&s=10" alt="Hotel">
+<h2>Hotel</h2> 
+<p>Book Hotels & Rooms</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService('Police Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRdIxO_ZaijzFT3j57e1KgOMonGMnXNQE3j9vyNi1EIw&s=10" alt="Police">
+<h2>Police</h2> 
+<p>Emergency & Complaint Services</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService('Cyber Security')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWr5DHaFNe4R6NEzvA4_3sKwRzn3sBCf8Nv_TiyFF7Lw&s=10" alt="Cyber Security">
+<h2>Cyber Security</h2><a href=click >click</a>
+<p>Online Safety & Cyber Help</p>
+</div>
+
+<div class="card" onclick="openService('BANK Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTluEaeV1x7d_VYGUVtczPkucQcBnvcpdvSdnlC7dmHjA&s=10" alt="Deposit">
+<h2>Bank</h2><a href=click >click</a>
+<p>Bank Deposit & Financial Services</p>
+</div>
+
+<div class="card" onclick="openService('108 Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHJgJLSb3OAXiLQElRWHP04hdtVARwtsy-ix6Jrb0sSA&s=10 " >
+<h2> 108 Services</h2> 
+<p>Doctor Appointment, Ambulance, Emergency</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService(' 104 Services')">
+<img src="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYacD7jfQAT35hIfD02uWFParIXWo3IDbG1MUzYNCQdg&s=10">
+<h2> 104 Services</h2> 
+<p> medical, Ambulance, Emergency</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService(' Books Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgYEr6ZkDvdC4WrHOjDDcYMjRvo8182olGTFNUDjLKw&s=10 ">
+<h2>Books library</h2> 
+<p> </p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService('Electrical Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO48wFlat1sn6BhnmGOJykNqDe4L0NCkyCTafV4gm4Mg&s=10 ">
+<h2>Electrical services</h2> 
+<p> current bill,house waring </p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService(' Bus Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-n90e-4dBG05mL3v4v-n-1RTOSF2anzbHDoYgnFgHrg&s=10 ">
+<h2>bus ticket</h2> 
+<p> srikakulam,vijayawada,hyderabad,bengaluru</p>
+<a href=click >click</a>
+</div>
+
+
+<div class="card" onclick="openService(' Train Services')">;
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLbvxFnTGN0Al6yLDj711oPgLwzcYmOcf1fhYjH5ErUw&s=10 ">
+<h2>train ticket</h2> 
+<p> Hyderabad,delhi, </p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService(' Indigo Services')">
+<img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzG7r7daddlHhnHSRJHB785em0Rr0C3866W1_X4BkycA&s=10 ">
+<h2>indigo ticket</h2> 
+<p>Hyderabad,delhi,</p>
+<a href=click >click</a>
+</div>
+ 
+
+<div class="card" onclick="openService(' Union Public Service Commission Services')">
+<img src="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcB5DaoA0--F5UolAyKqIjAARvwh8HRNdq1YMAv3CYbQ&s=10">
+<h2>UPSC  Services</h2> 
+<p>Union Public Service Commission</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService(' EAMCET papers')">
+<img src="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrGBJGJ3pJqRp5tahQGBFs9biJVWScnGe0_5Qvd-9ybg&s=10">
+<h2> eamcet paper</h2> 
+<p> 2020,2021,2022,2023</p>
+<a href=click >click</a>
+</div>
+
+<div class="card" onclick="openService(' central government schemes')">
+<img src="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd6RIqosLe7zFGM3BkwmBAU-PGb4ujCREZi7oKQB2Mmg&s=10">
+<h2>central government schemes</h2> 
+<p> </p>
+<a href=click >click</a>
+</div>
+
+ 
+
+</div>
+ <section class="contact">
+    <h2>📞 Contact Us</h2>
+
+    <form id="contactForm">
+         
+
+         
+    </form>
+
+    <div class="contact-info">
+        <p>Name :  MULLAPUDI SIDDU</p>
+        <p>📍 Address:mandava institute of engineering 396/2A2H, Vidya Nagar, Krishna District, Jaggaiahpet, Andhra Pradesh 521457, India</p>
+        <p>📞 Phone: +91  9059419023</p>
+        
+         
+    </div>
+</section>
+ 
+    
+
+
+
+</div>
+
+<script src="javascript.js"></script>
+
+</body>
+</html>
